@@ -14,6 +14,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/levifto1120/lfo-Rosei
 - Scales up, right, roll, kickUp, kickRight on every weapon call
 - Weapon-less probe calls pass through untouched
 - Misc tab: Third Person toggle, Camera X / Y / Z offset sliders, Third Person Crosshair toggle
+- Third person shows your original player body and hides the first-person viewmodel; everything restores when switched off
 - Crosshair draws in the center of the screen while third person is on
 - Mouse unlocks while the menu is open and restores the game's cursor when closed
 - Settings tab: save / load / delete / refresh configs, auto-load, unload button
