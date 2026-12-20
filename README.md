@@ -11,7 +11,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/levifto1120/lfo-Rosei
 ## Features
 
 - Recoil Reduction slider: 0% (stock) to 100% (zero recoil)
-- Humanization toggle + amount slider: shot-to-shot variance, natural residual and occasional slips so recoil never looks perfectly cancelled
+- Humanization toggle + amount slider: traces a near-circular recoil loop (shots advance around a circle with slight angle/radius wobble) so the reduced pattern looks natural
 - Scales up, right, roll, kickUp, kickRight on every weapon call
 - Weapon-less probe calls pass through untouched
 - Mouse unlocks while the menu is open and restores the game's cursor when closed
