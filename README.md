@@ -1,6 +1,6 @@
 # lfo-Roseige
 
-Roseige recoil control — scales the game's `FirstPerson.Recoil` camera values for every weapon so shots stay steady.
+Roseige recoil control — scales the game's `FirstPerson.Recoil` camera values for every weapon so shots stay steady, with optional humanization so the compensation looks natural.
 
 ## Loadstring
 
@@ -11,14 +11,16 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/levifto1120/lfo-Rosei
 ## Features
 
 - Recoil Reduction slider: 0% (stock) to 100% (zero recoil)
+- Humanization toggle + amount slider: shot-to-shot variance, natural residual and occasional slips so recoil never looks perfectly cancelled
 - Scales up, right, roll, kickUp, kickRight on every weapon call
 - Weapon-less probe calls pass through untouched
-- Toggle to disable without unloading
-- WindUI panel, toggle key RightShift
+- Mouse unlocks while the menu is open and restores the game's cursor when closed
+- Settings tab: save / load / delete / refresh configs, auto-load, unload button
+- Discord footer button with invite copy
 - Reload-safe: prefs carry across reloads, old wrappers go passthrough
 
 ## Controls
 
 - RightShift — show / hide panel
-- Enabled toggle
-- Recoil Reduction slider 0–100 (default 100)
+- Top-right X — unloads the script
+- Settings → Unload Script — unloads from the menu
