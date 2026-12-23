@@ -1,6 +1,6 @@
 # lfo-Roseige
 
-Roseige utility — recoil control, ESP, aimbot, and freecam.
+Roseige utility - recoil control, ESP, aimbot, and freecam.
 
 ## Loadstring
 
@@ -10,8 +10,8 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/levifto1120/lfo-Rosei
 
 ## Features
 
-- Aim tab: Aimbot with Aim Key (click the row, then press any key or mouse button — Escape cancels), Target Bone, FOV Radius, Smoothness, Reaction Delay, Vischeck (on = only locks enemies with clear line of sight; off = can aim through walls), FOV Circle, Target Tracer (color / thickness)
-- ESP tab: Boxes, Names, Health Bars, Distance, Tracers, Max Distance, ESP Color, Box / Tracer Thickness — fog-of-war streamed enemies, line-of-sight gated
+- Aim tab: Aimbot with Aim Key (click the row, then press any key or mouse button - Escape cancels), Target Bone, FOV Radius, Smoothness, Reaction Delay, Vischeck (aimbot only: on = only locks enemies with clear line of sight to the chosen bone; off = can aim through walls), FOV Circle, Target Tracer (color / thickness)
+- ESP tab: Boxes, Names, Health Bars, Distance, Tracers, Max Distance, ESP Color, Box / Tracer Thickness - shows every fog-of-war streamed enemy through walls (vischeck is aimbot-only)
 - Recoil tab: Recoil Control toggle + Recoil Reduction slider (0% stock to 100% zero recoil)
 - Camera tab: Freecam toggle + Freecam Key (click the row, then press any key or mouse button to toggle Freecam; default None) + Freecam Speed slider (mouse look, WASD/Space/E/Ctrl/Q flight)
 - Settings tab: Config Name, Auto Load, Saved Configs dropdown, Save / Load / Delete / Refresh, Unload Script
@@ -21,6 +21,6 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/levifto1120/lfo-Rosei
 
 ## Controls
 
-- RightShift — show / hide panel
-- Top-right X — unloads the script
-- Settings → Unload Script — unloads from the menu
+- RightShift - show / hide panel
+- Top-right X - unloads the script
+- Settings -> Unload Script - unloads from the menu
