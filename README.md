@@ -10,7 +10,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/levifto1120/lfo-Rosei
 
 ## Features
 
-- Aim tab: Aimbot with Aim Key (click the row, then press any key or mouse button - Escape cancels), Target Bone (Head aims the face / upper-neck band inside the head hitbox, Torso aims mid-chest), FOV Radius, Smoothness, Reaction Delay, Vischeck (aimbot only: on = only locks enemies with clear line of sight to the chosen bone; off = can aim through walls), FOV Circle, Target Tracer (color / thickness) - teammate players are skipped when TeamId attributes differ
+- Aim tab: Aimbot with Aim Key (click the row, then press any key or mouse button - Escape cancels), Target Bone (Head locks the real visible head part via the HN attribute / Neck joint, never the invisible decoy or a guessed blend; Torso aims mid-chest), FOV Radius, Smoothness, Reaction Delay, Vischeck (aimbot only: on = only locks enemies with clear line of sight to the chosen bone; off = can aim through walls), FOV Circle, Target Tracer (color / thickness) - teammate players are skipped when TeamId attributes differ
 - ESP tab: Boxes, Names, Health Bars, Distance, Tracers, Max Distance, ESP Color, Box / Tracer Thickness - shows every fog-of-war streamed enemy through walls (vischeck is aimbot-only; live player characters never block the sight ray)
 - Recoil tab: Recoil Control toggle + Recoil Reduction slider (0% stock to 100% zero recoil), No Spread toggle (zeros bullet spread via FirstPerson.CrosshairView, restored on disable / cleanup)
 - Camera tab: Freecam toggle + Freecam Key (click the row, then press any key or mouse button to toggle Freecam; default None) + Freecam Speed slider (mouse look, WASD/Space/E/Ctrl/Q flight)
